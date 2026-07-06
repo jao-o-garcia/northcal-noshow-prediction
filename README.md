@@ -40,10 +40,14 @@ northcal-noshow-prediction/
 │   ├── 01_problem_framing_and_data_understanding.ipynb
 │   ├── 02_preprocessing_eda_feature_engineering.ipynb
 │   ├── 03_model_development_and_evaluation.ipynb
-│   └── 04_explainability_bias_and_fairness_audit.ipynb
+│   ├── 04_explainability_bias_and_fairness_audit.ipynb
+│   └── 05_technical_presentation_slides.ipynb   # source for the Jupyter Slides deck
 ├── src/                # reusable pipeline code
 ├── reports/            # EDA report, figures, final report PDF
-├── presentations/      # technical deck + business deck
+├── presentations/
+│   ├── technical_deck_jupyter_slides.html  # Jupyter/reveal.js slides — technical audience
+│   ├── technical_deck.pptx                 # same content, PowerPoint format
+│   └── business_deck.pptx                  # ROI-focused deck — executive audience
 ├── README.md
 └── requirements.txt
 ```
