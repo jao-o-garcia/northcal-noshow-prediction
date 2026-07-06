@@ -1,0 +1,4 @@
+model,ROC-AUC,PR-AUC,recall (cancel),precision (cancel),F1
+Logistic Regression,0.8234,0.6525,0.767,0.5042,0.6084
+Random Forest,0.8988,0.7736,0.7619,0.6608,0.7077
+XGBoost,0.9037,0.7827,0.8273,0.6234,0.711

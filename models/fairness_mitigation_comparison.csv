@@ -1,0 +1,4 @@
+variant,ROC-AUC,F1,DPD,EOD
+Original model,0.9037,0.6837,0.2207,0.1494
+A: drop country proxy,0.8551,0.6225,0.1666,0.2557
+B: per-group thresholds (eq. odds),,0.6742,0.1097,0.0547
